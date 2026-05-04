@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alien Apartment Invaders</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="game-header">
+            <h1>👽 Alien Apartment Invaders 👽</h1>
+            <div class="score">
+                <span>Score: <span id="score">0</span></span>
+                <span>Aliens Stopped: <span id="aliens-stopped">0</span></span>
+            </div>
+        </div>
+        <canvas id="gameCanvas" width="800" height="600"></canvas>
+        <div class="game-controls">
+            <p>⬅️ ➡️ Move | ⬆️ Jump/Interact | ⬇️ Action</p>
+        </div>
+    </div>
+    
+    <script src="js/controls.js"></script>
+    <script src="js/animations.js"></script>
+    <script src="js/effects.js"></script>
+    <script src="js/player.js"></script>
+    <script src="js/npc.js"></script>
+    <script src="js/ai.js"></script>
+    <script src="js/collision.js"></script>
+    <script src="js/interaction.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
